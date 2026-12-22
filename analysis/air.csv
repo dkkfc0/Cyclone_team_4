@@ -1,0 +1,2 @@
+mode,area_m2,flow_m3_min,mass_kg_s,v_m_s,xi,dp_Pa,air_power_W,input_power_W
+optimal_speed,0.002826,0.59346,0.0118692,3.5,120,882.0,8.723862,6.0
