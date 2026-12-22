@@ -1,0 +1,6 @@
+id,description,previous_id,datetime_tz,raw_path,video_id,voltage_V,current_mA
+EXP-01,"крупная фракция кофе, прогон 1",,,data/raw/mass.csv,,12,500
+EXP-02,"крупная фракция кофе, прогон 2",EXP-01,,data/raw/mass.csv,,12,500
+EXP-03,"крупная фракция кофе, прогон 3",EXP-02,,data/raw/mass.csv,,12,500
+EXP-04,"мелкая фракция кофе, прогон 1",,,data/raw/mass.csv,,12,500
+EXP-05,"мелкая фракция кофе, прогон 2",,,data/raw/mass.csv,,12,500
