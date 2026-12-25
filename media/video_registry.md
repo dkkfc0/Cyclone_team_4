@@ -3,8 +3,7 @@
 Исследование циклонного фильтра диаметром 60 мм · [Все записи на Яндекс Диске](https://disk.yandex.ru/d/fH6eXiHRDwaetQ)
 
 ## Видеозаписи
-
-Номер VID обозначает файл. Номер EXP обозначает прогон. 
+ 
 
 | video_id | Ссылка на запись | Начало по имени файла | Прогон |
 |---|---|---|---|
@@ -12,7 +11,7 @@
 | VID-02 | [VID_20261222_101611.mp4](https://disk.yandex.ru/d/fH6eXiHRDwaetQ/VID_20261222_101849.mp4) | 22.12.2026 10:16:11 | EXP-02 |
 | VID-03 | [VID_20261222_101849.mp4](https://disk.yandex.ru/d/fH6eXiHRDwaetQ/VID_20261222_102311.mp4) | 22.12.2026 10:18:49 | EXP-03 |
 | VID-04 | [VID_20261222_102311.mp4](https://disk.yandex.ru/d/fH6eXiHRDwaetQ/VID_20261222_102858.mp4) | 22.12.2026 10:23:11 | EXP-04 |
-| VID-05 | [VID_20261222_102858.mp4](https://disk.yandex.ru/d/fH6eXiHRDwaetQ/VID_20261222_102858.mp4) | 22.12.2026 10:28:58 | EXP-05 |
+| VID-05 | [VID_20261222_102858.mp4](https://disk.yandex.ru/d/fH6eXiHRDwaetQ/VID_20261222_103306.mp4) | 22.12.2026 10:28:58 | EXP-05 |
 
 
 
